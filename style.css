@@ -1,0 +1,45 @@
+body{
+    background-color: rgb(226, 223, 223);
+    font-family: 'Courier New', Courier, monospace;
+    max-height: 100%;
+    width: auto;
+}
+h1{
+background-color: chocolate;
+border-width: medium;
+border-style: solid;
+border-radius: 50px;
+padding: 25px;
+margin: 25px;
+}
+p{
+background-color: antiquewhite;
+font-weight: bold;
+font-family: 'Times New Roman', Times, serif;
+max-width: 50%;
+    height: auto;
+}
+a{
+    color: brown;
+}
+h3{
+    background-color: darkgrey;
+    border-style: dashed;
+    border-width: medium;
+
+}
+img{
+    border-width: thick;
+    border-style: solid;
+    max-width: 50%;
+    height: auto;
+}
+form{
+     font-family: 'Times New Roman', Times, serif;
+     background-color: antiquewhite;
+    border-width: medium;
+    border-style: dotted;
+    max-width: 50%;
+    height: auto;
+    padding: 25px;
+}
